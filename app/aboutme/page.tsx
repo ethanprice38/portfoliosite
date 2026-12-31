@@ -16,17 +16,16 @@ export default function AboutMe() {
         />
         <div className="space-y-6 font-mono text-sm leading-relaxed text-gray-300 sm:text-base">
           <p>
-            I’m a software engineer and University of Maryland computer science
-            graduate, passionate about solving real-world problems through
-            creative and efficient solutions. My diverse interests— guitar,
-            mindfulness, and working with children as a substitute teacher— have
-            shaped my journey and fueled my curiosity in technology.
+            I&#39;m a software engineer and University of Maryland computer
+            science graduate, passionate about solving real-world problems
+            through technology and entrepreneurship.
           </p>
 
           <p>
-            Inspired by my love for music, I developed the{" "}
-            <b>Guitar Chord Analyzer</b>, a tool to help guitarists improve
-            their skills and streamline songwriting.
+            Outside of software, I enjoy playing guitar, strength training,
+            reading philosophy, and practicing meditation. I&#39;m particularly
+            interested in questions about human experience, consciousness, and
+            what it means to live a good life.
           </p>
 
           <p>
