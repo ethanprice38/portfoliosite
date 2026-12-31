@@ -23,8 +23,8 @@ export default function AboutMe() {
           </h1>
         </div>
         <p className="px-5 font-mono max-w-4xl text-gray-300 mt-6">
-          I’m a software engineer studying at the University of Maryland;
-          passionate about solving real-world problems through creative and
+          I’m a software engineer and University of Maryland computer science
+          graduate, passionate about solving real-world problems through creative and
           efficient solutions. My diverse interests— guitar, mindfulness, and
           working with children as a Registered Behavior Technician— have shaped
           my journey and fueled my curiosity in technology.
