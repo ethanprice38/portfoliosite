@@ -16,6 +16,7 @@ export default {
       },
       fontFamily: {
         inter: ["Inter", "sans-serif"],
+        mono: ["var(--font-geist-mono)", "monospace"],
       },
     },
   },

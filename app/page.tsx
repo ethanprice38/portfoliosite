@@ -1,16 +1,13 @@
-import MyButton from "@/components/MyButton";
 import React from "react";
-import { RESUME_FILENAME } from "./constants";
 
 export default function Home() {
   return (
-    <main
-      className={`relative bg-gradient-to-b from-[#121038] to-[#000000] flex flex-col justify-center items-center mx-auto
-    sm:px-10 min-h-screen overflow-y-auto px-4 pb-10`}
-    >
-      <div className="flex flex-row space-x-5">
+    <main className="flex flex-1 flex-col items-center justify-center bg-gradient-to-b from-[#121038] to-[#000000] px-4 py-12 sm:px-6">
+      <div className="flex flex-row items-center space-x-3">
         <a
           href="https://github.com/ethanprice38"
+          aria-label="GitHub"
+          className="p-2"
           target="_blank"
           rel="noopener noreferrer"
         >
@@ -26,6 +23,8 @@ export default function Home() {
         </a>
         <a
           href="https://linkedin.com/in/ethanpriceSWE"
+          aria-label="LinkedIn"
+          className="p-2"
           target="_blank"
           rel="noopener noreferrer"
         >
@@ -42,6 +41,8 @@ export default function Home() {
         </a>
         <a
           href="mailto:ethanprice082@gmail.com"
+          aria-label="Email"
+          className="p-2"
           target="_blank"
           rel="noopener noreferrer"
         >
@@ -60,40 +61,19 @@ export default function Home() {
         </a>
       </div>
       <div className="max-w-full text-white mt-10">
-        <h1 className="text-center tracking-tight font-mono font-semibold text-5xl">
+        <h1 className="text-center tracking-tight font-mono font-semibold text-4xl sm:text-5xl">
           Hi, I&#39;m Ethan Price
         </h1>
       </div>
 
-      <div className="max-w-5xl mt-5">
-        <p className="text-white text-center font-mono">
-          I&#39;m a Full-Stack Software Engineer and undergraduate computer
-          science major at the <b>University of Maryland, College Park</b> on a
-          mission to enrich the day-to-day experiences of users through
-          intuitive tech solutions, especially through the application of my
-          knowledge from other domains.
+      <div className="mt-6 max-w-3xl">
+        <p className="text-center font-mono text-sm leading-relaxed text-gray-200 sm:text-base">
+          I&#39;m a Full-Stack Software Engineer and computer science graduate
+          of the <b>University of Maryland, College Park</b> on a mission to
+          enrich the day-to-day experiences of users through intuitive tech
+          solutions, especially through the application of my knowledge from
+          other domains.
         </p>
-      </div>
-
-      <div className="mt-5 px-5 py-5 justify-center items-center flex flex-row space-x-10">
-        <MyButton
-          text="Learn About Me"
-          redirectValue="aboutme"
-          isDownload={false}
-          otherClasses="bg-[#333333] hover:bg-neutral-800"
-        />
-        <MyButton
-          text="See My Projects"
-          redirectValue="projects"
-          isDownload={false}
-          otherClasses="bg-[#333333] hover:bg-neutral-800"
-        />
-        <MyButton
-          text="View Resume"
-          redirectValue={`/${RESUME_FILENAME}`}
-          isDownload={true}
-          otherClasses="bg-[#333333] hover:bg-neutral-800"
-        />
       </div>
     </main>
   );
