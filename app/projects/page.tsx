@@ -18,6 +18,18 @@ export default function Projects() {
 
       <hr className="border-t-1 border-white w-full mt-5" />
       <ProjectCard
+        title="Keepfire"
+        dateRange="December 2026 - Present"
+        description={`
+          Keepfire is a full-stack web application that helps HVAC companies recover missed calls and follow up on outstanding estimates. 
+          It gives office teams one place to see which customers need attention, who is handling them, and what has been taken care of. 
+          It’s built with TypeScript, ReactJS, NextJS, TailwindCSS, FastAPI, MongoDB, and Twilio.
+        `}
+        logoSrc="/keepfire_logo.png"
+        logoAlt="Keepfire Logo"
+        link="https://www.keepfire.app"
+      />
+      <ProjectCard
         title="Stretch With Donna"
         dateRange="June 2025"
         description={`
@@ -29,20 +41,6 @@ export default function Projects() {
         logoAlt="Stretch With Donna Logo"
         link="https://www.stretchwithdonna.com"
       />
-      <ProjectCard
-        title="Behaviorist"
-        dateRange="January 2025 - Present"
-        description={`
-          Behaviorist is a full-stack, cross-platform app designed to enable
-          users to apply the science of behavior analysis to change behaviors
-          and build habits. It’s built with TypeScript, TailwindCSS, React Native,
-          ExpressJS, and PostgreSQL. I am not able to work on Behaviorist currently due to work, school, 
-          and other projects I am working on, but it will be completed by the end of 2025!
-        `}
-        logoSrc="/behavioristlogo_big_highres_white.png"
-        logoAlt="Behaviorist Logo"
-      />
-
       <ProjectCard
         title="Guitar Fretboard Analyzer"
         dateRange="June 2024 - July 2024, December 2024"
