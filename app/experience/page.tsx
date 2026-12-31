@@ -7,6 +7,19 @@ export default function Experience() {
     <PageShell title="Work Experience">
       <div className="space-y-6">
         <ExperienceCard
+          role="Founder & Software Engineer"
+          company="Keepfire"
+          dateRange="December 2026 - Present"
+          highlights={[
+            "Founded a software business focused on helping home service companies recover missed revenue opportunities and build stronger customer relationships through reliable follow-up.",
+            "Built the full-stack web application with TypeScript, React, Next.js, Tailwind CSS, FastAPI, and MongoDB, integrating Twilio for call routing and telephony.",
+            "Developed a shared Action Center that turns missed calls and manually entered follow-ups into assigned, trackable work, giving owners visibility into outstanding customer commitments.",
+          ]}
+          logoSrc="/keepfire_logo.png"
+          logoAlt="Keepfire Logo"
+          link="https://www.keepfire.app"
+        />
+        <ExperienceCard
           role="Software Engineer Intern"
           company="Xometry"
           location="Bethesda, MD"

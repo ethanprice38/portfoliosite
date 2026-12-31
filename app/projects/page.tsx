@@ -7,19 +7,6 @@ export default function Projects() {
     <PageShell title="Projects">
       <div className="space-y-6">
         <ProjectCard
-          title="Keepfire"
-          dateRange="December 2026 - Present"
-          description={`
-          Keepfire is a full-stack web application that helps home service companies generate more revenue and build stronger customer relationships. 
-          It helps businesses recover missed calls, makes sure callbacks, estimates, and customer follow-ups get handled, 
-          and gives owners visibility into the commitments that matter most to revenue and customer trust. 
-          It’s built with TypeScript, ReactJS, NextJS, TailwindCSS, FastAPI, MongoDB, and Twilio.
-        `}
-          logoSrc="/keepfire_logo.png"
-          logoAlt="Keepfire Logo"
-          link="https://www.keepfire.app"
-        />
-        <ProjectCard
           title="Stretch With Donna"
           dateRange="January 2025"
           description={`
