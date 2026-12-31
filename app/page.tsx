@@ -68,11 +68,10 @@ export default function Home() {
 
       <div className="mt-6 max-w-3xl">
         <p className="text-center font-mono text-sm leading-relaxed text-gray-200 sm:text-base">
-          I&#39;m a Full-Stack Software Engineer and computer science graduate
-          of the <b>University of Maryland, College Park</b> on a mission to
-          enrich the day-to-day experiences of users through intuitive tech
-          solutions, especially through the application of my knowledge from
-          other domains.
+          I&#39;m a software engineer and entrepreneur with a background in
+          computer science from the <b>University of Maryland, College Park</b>.
+          I&#39;m passionate about technology, philosophy, and building things
+          that improve people&#39;s lives.
         </p>
       </div>
     </main>
