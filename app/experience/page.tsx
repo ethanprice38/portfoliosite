@@ -7,7 +7,7 @@ export default function Experience() {
     <PageShell title="Work Experience">
       <div className="space-y-6">
         <ExperienceCard
-          role="Founder & Software Engineer"
+          role="Founder"
           company="Keepfire"
           dateRange="December 2026 - Present"
           highlights={[
