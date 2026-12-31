@@ -1,4 +1,3 @@
-"use client";
 import Link from "next/link";
 import React from "react";
 
@@ -6,30 +5,31 @@ const MyButton = ({
   text,
   redirectValue,
   isDownload,
-  otherClasses,
+  otherClasses = "",
 }: {
   text: string;
   redirectValue: string;
   isDownload: boolean;
   otherClasses?: string;
 }) => {
+  const className = `rounded-lg px-5 py-3 text-center font-mono tracking-tight text-white transition-colors ${otherClasses}`;
+
   if (isDownload) {
     return (
-      <button
-        onClick={() => window.open(`${redirectValue}`, "_blank")}
-        className={`relative rounded px-5 py-3 text-white transition-all duration-300 hover:ring-2 hover:ring-neutral-800 hover:ring-offset-2 ${otherClasses}`}
+      <a
+        href={redirectValue}
+        target="_blank"
+        rel="noopener noreferrer"
+        className={className}
       >
-        <span className="relative font-mono tracking-tight">{text}</span>
-      </button>
+        {text}
+      </a>
     );
   }
 
   return (
-    <Link
-      href={`/${redirectValue}`}
-      className={`relative rounded px-5 py-3 text-white transition-all duration-300 hover:ring-2 hover:ring-neutral-800 hover:ring-offset-2 ${otherClasses}`}
-    >
-      <span className="relative font-mono tracking-tight">{text}</span>
+    <Link href={`/${redirectValue}`} className={className}>
+      {text}
     </Link>
   );
 };

@@ -7,6 +7,7 @@ interface ProjectCardProps {
   description: string;
   logoSrc?: string;
   logoAlt?: string;
+  lightLogoBackground?: boolean;
   link?: string;
 }
 
@@ -16,43 +17,41 @@ export default function ProjectCard({
   description,
   logoSrc,
   logoAlt,
+  lightLogoBackground = false,
   link,
 }: ProjectCardProps) {
   return (
-    <section className="my-5">
-      <div className="px-5 flex flex-col sm:flex-row sm:justify-between sm:items-center">
-        <div className="flex items-center space-x-4">
-          {logoSrc && (
-            <Image
-              src={logoSrc}
-              alt={logoAlt ?? title}
-              width={80}
-              height={60}
-              className="object-cover"
-            />
-          )}
-          <h2 className="text-white font-mono font-extrabold text-xl">
-            {title}
-          </h2>
-        </div>
-        <div className="text-white font-mono mt-5">
-          <p className="text-sm">{dateRange}</p>
-        </div>
-      </div>
-      <div className="mt-3 px-7">
-        {link && (
-          <a
-            href={link}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-white font-mono tracking-tight underline hover:text-blue-300"
-          >
-            {link}
-          </a>
+    <section className="rounded-xl border border-white/10 bg-white/5 p-5 font-mono sm:p-7">
+      <div className="flex items-center gap-4">
+        {logoSrc && (
+          <Image
+            src={logoSrc}
+            alt={logoAlt ?? title}
+            width={72}
+            height={72}
+            className={`h-16 w-16 shrink-0 rounded-lg object-contain sm:h-[72px] sm:w-[72px] ${
+              lightLogoBackground ? "bg-[#f4f1ea]" : ""
+            }`}
+          />
         )}
-        <p className="text-gray-300 font-mono">{description}</p>
+        <div className="flex min-w-0 flex-1 flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6">
+          <h2 className="text-lg font-bold text-white sm:text-xl">{title}</h2>
+          <p className="text-sm text-gray-300 sm:text-right">{dateRange}</p>
+        </div>
       </div>
-      <hr className="border-t border-white w-full mt-5" />
+      <p className="mt-4 text-sm leading-relaxed text-gray-300 sm:text-base">
+        {description}
+      </p>
+      {link && (
+        <a
+          href={link}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-4 inline-block break-all text-sm text-[#6db8ff] underline underline-offset-4 hover:text-white"
+        >
+          {link.replace(/^https:\/\/(www\.)?/, "").replace(/\/$/, "")}
+        </a>
+      )}
     </section>
   );
 }
