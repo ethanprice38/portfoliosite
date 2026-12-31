@@ -13,7 +13,7 @@ export default function Experience() {
           highlights={[
             "Founded a software business focused on helping home service companies recover missed revenue opportunities and build stronger customer relationships through reliable follow-up.",
             "Built the full-stack web application with TypeScript, React, Next.js, Tailwind CSS, FastAPI, and MongoDB, integrating Twilio for call routing and telephony.",
-            "Designed the product to make revenue-producing customer commitments visible, owned, and actionable, so teams always know what needs to happen next and nothing slips through the cracks.",
+            "Designed the product to make revenue-producing customer commitments visible, owned, and actionable, keeping valuable follow-up from getting forgotten.",
           ]}
           logoSrc="/keepfire_logo.png"
           logoAlt="Keepfire Logo"
