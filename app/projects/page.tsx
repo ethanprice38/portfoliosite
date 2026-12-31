@@ -21,9 +21,9 @@ export default function Projects() {
         title="Keepfire"
         dateRange="December 2026 - Present"
         description={`
-          Keepfire is a full-stack operational follow-up system for home-service businesses, starting with HVAC companies. 
-          In a busy office, it’s easy to lose track of who is handling what. Keepfire brings calls, customers, jobs, and follow-ups 
-          together so office teams can see what needs to happen next, who is responsible, and whether it actually got done. 
+          Keepfire is a full-stack web application that helps home service companies generate more revenue and build stronger customer relationships. 
+          It helps businesses recover missed calls, makes sure callbacks, estimates, and customer follow-ups get handled, 
+          and gives owners visibility into the commitments that matter most to revenue and customer trust. 
           It’s built with TypeScript, ReactJS, NextJS, TailwindCSS, FastAPI, MongoDB, and Twilio.
         `}
         logoSrc="/keepfire_logo.png"
