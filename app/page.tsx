@@ -1,6 +1,4 @@
-import MyButton from "@/components/MyButton";
 import React from "react";
-import { RESUME_FILENAME } from "./constants";
 
 export default function Home() {
   return (
@@ -76,33 +74,6 @@ export default function Home() {
           solutions, especially through the application of my knowledge from
           other domains.
         </p>
-      </div>
-
-      <div className="mt-10 flex w-full max-w-xs flex-col gap-4 sm:max-w-none sm:flex-row sm:flex-wrap sm:justify-center">
-        <MyButton
-          text="Learn About Me"
-          redirectValue="aboutme"
-          isDownload={false}
-          otherClasses="bg-[#333333] hover:bg-neutral-800"
-        />
-        <MyButton
-          text="See My Projects"
-          redirectValue="projects"
-          isDownload={false}
-          otherClasses="bg-[#1E90FF] hover:bg-[#187bcd]"
-        />
-        <MyButton
-          text="Work Experience"
-          redirectValue="experience"
-          isDownload={false}
-          otherClasses="bg-[#333333] hover:bg-neutral-800"
-        />
-        <MyButton
-          text="View Resume"
-          redirectValue={`/${RESUME_FILENAME}`}
-          isDownload={true}
-          otherClasses="bg-[#333333] hover:bg-neutral-800"
-        />
       </div>
     </main>
   );
