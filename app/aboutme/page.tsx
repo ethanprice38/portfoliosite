@@ -37,9 +37,9 @@ export default function AboutMe() {
         </p>
 
         <p className="px-5 font-mono max-w-4xl text-gray-300 mt-6">
-          Currently, I&#39;m building <b>Behaviorist</b>, an app designed to
-          enable users to utilize the science of behavior analysis to change
-          behaviors, form new habits, and live intentional lives.
+          Currently, I&#39;m building <b>Keepfire</b>, a follow-up system that
+          helps home-service businesses keep track of what each customer needs,
+          who is responsible, and whether it got done.
         </p>
 
         <div className="flex px-5 py-5 flex-row items-center justify-center space-x-10 mt-5">
